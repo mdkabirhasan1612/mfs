@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Outfit', sans-serif;
+}
+:root {
+  --primary-blue: #0874f2; 
+  --light-gray-bg: #f4f5f7; 
+  --dark-text: #080808; 
+  --white: #ffffff; 
+  --input-radius: 25px; 
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0; 
+}
+.mobile-mockup {
+  width: 450px; 
+  height: 930px; 
+  background-color: var(--white);
+  border: 10px solid var(--dark-text); 
+  border-radius: 40px; 
+  box-shadow: 0 40px 60px -20px rgba(0, 0, 0, 0.3); 
+  position: relative;
+  overflow: hidden;
+}
+
+.mobile-camera {
+  position: absolute;
+  top: 8px; 
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px; 
+  height: 25px; 
+  background-color: var(--dark-text);
+  border-radius: 15px; 
+  z-index: 10; 
+}
+
+.mobile-display {
+  padding: 0; 
+  height: 100%;
+}
+
+.screen-content {
+  background-color: var(--light-gray-bg); 
+  height: 100%;
+  width: 100%;
+  display: flex; 
+  flex-direction: column;
+  align-items: center; 
+  padding-top: 100px; 
+}
+
+.logo-container {
+  margin-bottom: 50px; 
+  width: 150px; 
+  height: 150px; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(
+    circle at center,
+    transparent 65%,
+    rgba(8, 116, 242, 0.1) 65%
+  );
+  border-radius: 50%; 
+}
+
+.main-logo {
+  width: 80px; 
+  height: auto;
+}
+.login-card {
+  width: 90%; 
+  max-width: 320px; 
+  background-color: var(--white);
+  padding: 30px; 
+  border-radius: 20px; 
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1); 
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; 
+}
+
+.form-fieldset {
+  border: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px; 
+}
+
+.form-label {
+  text-align: left;
+  font-weight: 600; 
+  color: var(--dark-text); 
+  padding-left: 2px;
+  font-size: 14px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px 20px; 
+  background-color: var(--light-gray-bg); 
+  border: none;
+  border-radius: var(--input-radius); 
+  font-size: 15px;
+  color: var(--dark-text);
+  outline: none;
+}
+
+.form-input:focus {
+  background-color: var(--white); 
+  box-shadow: 0 0 0 1px var(--primary-blue); 
+}
+
+.login-btn {
+  width: 100%;
+  padding: 16px 0; 
+  margin-top: 15px; 
+  background-color: var(--primary-blue); 
+  color: var(--white); 
+  border: none;
+  border-radius: var(--input-radius); 
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(8, 116, 242, 0.4); 
+  transition: background-color 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #065ecf;
+}

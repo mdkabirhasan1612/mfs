@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MFS Login</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+  </head>
+  <body>
+    <div class="page-container">
+      <div class="mobile-mockup">
+        <div class="mobile-camera"></div>
+        <div class="mobile-display">
+          <div class="screen-content">
+            <div class="logo-container">
+              <img src="images/Logo.png" alt="Logo" class="main-logo" />
+            </div>
+
+            <div class="login-card">
+              <form class="login-form">
+                <fieldset class="form-fieldset">
+                  <label for="phoneNumber" class="form-label">Mobile Number</label>
+                  <input
+                    type="tel"
+                    id="phoneNumber" 
+                    class="form-input"
+                    placeholder="Enter your number"
+                  />
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                  <label for="password" class="form-label">4 Digit Pin</label>
+                  <input
+                    type="password"
+                    id="password" 
+                    class="form-input"
+                    placeholder="Enter 4 Digit Pin"
+                    maxlength="4"
+                  />
+                </fieldset>
+
+                <button type="button" class="login-btn" id="logIn">
+                  Login
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
